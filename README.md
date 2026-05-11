@@ -1,6 +1,3 @@
-# dev-mobeen
-GitHub Profile README
-
 # Muhammad Mobeen 👋
 
 Full Stack Developer | MERN | Blockchain | AI Integrations
